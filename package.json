@@ -1,0 +1,30 @@
+{
+  "name": "react-saga",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.26.2",
+  "dependencies": {
+    "events": "^3.3.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "redux": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.2",
+    "react-redux": "^9.2.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0"
+  }
+}
